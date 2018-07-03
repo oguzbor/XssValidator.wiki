@@ -9,3 +9,14 @@ Apache Jmeter projelerinde dağıtık test koşumu yapabilirsiniz.
 
 **Dağıtık test:** birden fazla ortamda aynı anda hedef siteye yapılabilecek bir saldırıda N kadar bilgisayar, N kadar Thread (user) ile BoTneT saldırısı muadili bir saldırı yapılabilir. 
 
+![1](https://github.com/oguzbor/XssValidator/blob/master/ggg.PNG)
+
+![2](https://github.com/oguzbor/XssValidator/blob/master/g2.PNG)
+
+![3](https://github.com/oguzbor/XssValidator/blob/master/g3.PNG)
+
+![4](https://github.com/oguzbor/XssValidator/blob/master/g4.PNG)
+
+**Jmeter'ı indirmek aşağıdaki linkten yararlanabilirsiniz.**
+
+# [Apache Jmeter Download](http://jmeter.apache.org/download_jmeter.cgi)
